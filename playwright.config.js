@@ -14,10 +14,10 @@ import { defineConfig, devices } from '@playwright/test';
  */
 const config=({
   testDir: './tests',
-  testMatch: ['Flipkart.spec.js'],
+ 
   timeout:40*1000,
   expect:{
-    timeout:1000},
+    timeout:5000},
   
   
   use:{

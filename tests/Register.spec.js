@@ -1,4 +1,4 @@
-const {test,expect}=require('@playwright/test')
+const {test,expect}=require('@playwright/test');
 
 test('Registerpage',async({page})=>{
 await page.goto("https://rahulshettyacademy.com/client/#/auth/login");
@@ -25,5 +25,6 @@ await check.click();
 await submit.click();
 const validation=await page.locator(".headcolor");
 await expect(validation).toContainText("Account Created Successfully");
+
 
 });
